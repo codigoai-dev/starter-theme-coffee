@@ -3187,23 +3187,20 @@ mark {
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
-@supports selector(::-webkit-scrollbar) {
-  [data-tabs] [role="tablist"],
-  nav[aria-label="Pagination"] > ol { scrollbar-width: auto; }
-  ::-webkit-scrollbar { width: 14px; height: 8px; }
-  ::-webkit-scrollbar-track { background: var(--ca-tertiary-bg); }
-  ::-webkit-scrollbar-thumb {
-    background: var(--ca-field-border);
-    border: 3px solid var(--ca-tertiary-bg);
-    border-radius: 50rem;
-  }
-  ::-webkit-scrollbar-thumb:hover { background: var(--ca-caramel); }
-  [data-tabs] ::-webkit-scrollbar-thumb,
-  nav[aria-label="Pagination"] ::-webkit-scrollbar-thumb { border-width: 2px; }
+/* Native scrolling follows the theme palette and browser/OS visibility settings. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--ca-field-border) var(--ca-tertiary-bg);
 }
-@supports not selector(::-webkit-scrollbar) {
-  * { scrollbar-color: var(--ca-field-border) var(--ca-tertiary-bg); }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: var(--ca-tertiary-bg); }
+::-webkit-scrollbar-thumb {
+  background: var(--ca-field-border);
+  border: 2px solid var(--ca-tertiary-bg);
+  border-radius: 50rem;
 }
+::-webkit-scrollbar-thumb:hover { background: var(--ca-caramel); }
+::-webkit-scrollbar-corner { background: var(--ca-tertiary-bg); }
 
 @keyframes ca-wiggle {
   25% { rotate: -7deg; }
