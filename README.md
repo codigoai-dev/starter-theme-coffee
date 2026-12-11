@@ -1,8 +1,10 @@
-# Coffee starter theme
+# Coffee — Free Coffee shop CSS theme & UI kit
 
-Coffee-shop warmth, creamy surfaces and hand-drawn details.
+A free coffee shop CSS theme & UI kit in HTML, CSS and JavaScript. Coffee-shop warmth, creamy surfaces and hand-drawn details. Light and dark modes are included.
 
-A lightweight HTML, CSS, and JavaScript theme by CodigoAi.
+[Free coffee shop CSS theme & UI kit: live preview and components](https://codigoai.dev/library/themes/coffee).
+
+Related: [Tarifa theme](https://github.com/codigoai-dev/starter-theme-tarifa) · [Cotton Candy theme](https://github.com/codigoai-dev/starter-theme-cotton-candy) · [Comics theme](https://github.com/codigoai-dev/starter-theme-comics) · [All website themes](https://codigoai.dev/library/themes).
 
 ## Installation
 
